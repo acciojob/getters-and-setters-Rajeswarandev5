@@ -10,7 +10,7 @@ class Person {
 	}
 	
 	set name(name){
-		this._age = name;
+		this._name = name;
 	}
 	get age(){
 		return this._age;
